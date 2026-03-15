@@ -1,0 +1,35 @@
+# Housing Price Prediction
+
+## Overview
+This project predicts housing prices using machine learning regression models.
+
+## Dataset Features
+- SquareFeet
+- Bedrooms
+- Bathroom
+- Neighborhood
+- YearBuilt
+
+## Models Used
+- Linear Regression
+- Ridge Regression
+- Lasso Regression
+
+## Evaluation Metrics
+- MAE
+- MSE
+- R² Score
+
+## Project Structure
+data/ → dataset  
+notebook/ → analysis notebook  
+src/ → model training code  
+images/ → visualization results  
+
+## How to Run
+
+1. Install dependencies
+pip install -r requirements.txt
+
+2. Run the model
+python src/model_training.py
